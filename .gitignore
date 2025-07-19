@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+
+# Model files
+*.pkl
+*.joblib
+
+# Dataset
+dataset/
+data/
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,57 @@
+{
+  "Logistic Regression": {
+    "accuracy": 66.92,
+    "precision": 66.42,
+    "recall": 68.45,
+    "f1": 67.42,
+    "auc": 73.43,
+    "train_time": 0.46,
+    "confusion_matrix": [
+      [
+        1308,
+        692
+      ],
+      [
+        631,
+        1369
+      ]
+    ]
+  },
+  "Decision Tree": {
+    "accuracy": 66.25,
+    "precision": 67.57,
+    "recall": 62.5,
+    "f1": 64.94,
+    "auc": 66.05,
+    "train_time": 4.06,
+    "confusion_matrix": [
+      [
+        1400,
+        600
+      ],
+      [
+        750,
+        1250
+      ]
+    ]
+  },
+  "Random Forest": {
+    "accuracy": 75.0,
+    "precision": 74.56,
+    "recall": 75.9,
+    "f1": 75.22,
+    "auc": 83.34,
+    "train_time": 9.76,
+    "confusion_matrix": [
+      [
+        1482,
+        518
+      ],
+      [
+        482,
+        1518
+      ]
+    ]
+  },
+  "best_model": "Random Forest"
+}
