@@ -30,7 +30,7 @@ CHART_FILES = [
 
 # The supplied source archive does not contain trained model or chart artifacts.
 # When those original files are present, the existing prediction and metrics
-
+# behavior below remains unchanged; otherwise the pages still render helpfully.
 required_artifacts = [
     os.path.join(MODEL_DIR, "results.json"),
     os.path.join(MODEL_DIR, "scaler.pkl"),
